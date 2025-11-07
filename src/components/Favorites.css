@@ -1,0 +1,32 @@
+.favorites {
+  margin-bottom: var(--spacing-lg);
+}
+
+.favorites-grid {
+  display: flex;
+  gap: var(--spacing-md);
+  overflow-x: auto;
+  padding: var(--spacing-sm) 0;
+}
+
+.favorite-item {
+  background: white;
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  min-width: 200px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.favorite-info h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.favorite-info p {
+  margin: var(--spacing-xs) 0 0;
+  color: var(--color-text-light);
+  font-size: 0.875rem;
+}
